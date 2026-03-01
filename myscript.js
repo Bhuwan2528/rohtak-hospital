@@ -107,3 +107,31 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
 });
+
+
+
+
+
+
+
+
+
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  var name = document.getElementById("name").value;
+  var phone = document.getElementById("phone").value;
+  var treatment = document.getElementById("treatment").value;
+  var date = document.getElementById("date").value;
+  var message = document.getElementById("message").value;
+
+  var whatsappMessage = 
+  "New Appointment Enquiry:%0A%0A" +
+  "Name: " + name + "%0A" +
+  "Phone: " + phone + "%0A" +
+  "Treatment: " + treatment + "%0A" +
+  "Preferred Date: " + date + "%0A" +
+  "Message: " + message;
+
+  window.open("https://wa.me/9138563856?text=" + whatsappMessage, "_blank");
+});

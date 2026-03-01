@@ -536,70 +536,73 @@
             <!-- product-section -->
 
             <!-- appointment-sectopn -->
-            <section class="prt-row prt-bg bg-base-darkblack prt-bgimage-yes bg-img2 appointment-section position-relative clearfix">
-                <div class="prt-row-wrapper-bg-layer prt-bg-layer bg-base-darkblack"></div>
-                <div class="container">
-                    <div class="row">
-                        <div class="col-lg-12">
-                            <!-- section title -->
-                            <div class="section-title title-style-center_text">
-                                <div class="title-header">
-                                    <h2 class="title">Explain your health problem</h2>
-                                </div>
-                            </div>
-                            <!-- section title end-->
-                        </div>
-                    </div>
-                    <div class="row mt-25">
-                        <div class="col-lg-12">
-                            <div class="prt-appointment-block">
-                                <form action="#" class="query_form wrap-form clearfix" method="post">
-                                    <div class="row">
-                                        <div class="col-lg-8 col-md-12">
-                                            <div class="row">
-                                                <div class="col-md-6">
-                                                    <span class="text-input">
-                                                        <input name="name" type="text" value="" placeholder="Name*" required="required">
-                                                    </span>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <span class="text-input">
-                                                        <input name="phone" type="text" value="" placeholder="Phone*" required="required">
-                                                    </span>
-                                                </div>
-                                                <div class="col-md-6">
-                                                    <span class="text-input select-option">
-                                                         <select id="subject" name="user_state">
-                                                            <option value="select-subject">Subject*</option>
-                                                            <option value="subject1">General Medicine</option>
-                                                            <option value="subject2">Pediatrics</option>
-                                                            <option value="subject3">Detox & Rejuvenation</option>
-                                                            <option value="subject4">Eye, ENT & Dental Care</option>
-                                                        </select>
-                                                    </span>
-                                                </div>
-                                                <div class="col-md-6">
-                                                   <span class="text-input">
-                                                        <input name="date" type="date" value="" required="required">
-                                                   </span> 
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-lg-4 col-md-12">
-                                            <span class="text-input">
-                                                <textarea name="message" rows="4" placeholder="Message*" required="required"></textarea>
-                                            </span>
-                                        </div>
-                                        <div class="col-md-12 text-center">
-                                           <button class="prt-btn prt-btn-size-md prt-btn-shape-round prt-btn-style-fill prt-btn-color-darkcolor" type="submit">Make a appointment</button>
-                                        </div>
-                                    </div>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+<section class="enquiry-section">
+  <div class="container enquiry-wrapper">
+
+    <!-- LEFT CONTENT -->
+    <div class="enquiry-left">
+
+    <h2>Book Your Ayurvedic Consultation Today</h2>
+    <p>
+        Get personalized Ayurvedic treatment from experienced doctors 
+        at Rohtak Hospital. Safe, natural and long-term healing solutions.
+    </p>
+
+    <div class="benefits-grid">
+
+        <div class="benefit-box">
+        <h4>Personalized Care</h4>
+        <p>Customized treatment plan.</p>
+        </div>
+
+        <div class="benefit-box">
+        <h4>Our Expert Doctors</h4>
+        <p>Dr. Sumit & Dr. Pooja Sharma.</p>
+        </div>
+
+        <div class="benefit-box">
+        <h4>Natural Medicines</h4>
+        <p>Safe herbal formulations.</p>
+        </div>
+
+    </div>
+
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="enquiry-right">
+
+      <form id="bookingForm">
+
+        <h3>Enquiry / Appointment Booking</h3>
+
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <select id="treatment" required>
+          <option value="">Select Treatment</option>
+          <option>Acidity</option>
+          <option>Piles</option>
+          <option>Fissure</option>
+          <option>Fistula</option>
+          <option>Skin Disorder</option>
+          <option>Diabetes</option>
+          <option>Asthma</option>
+          <option>Arthritis</option>
+        </select>
+
+        <input type="date" id="date" required>
+
+        <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Enquiry</button>
+
+      </form>
+
+    </div>
+
+  </div>
+</section>
             <!-- appointment-sectopn end-->
 
             <!-- info-section -->
